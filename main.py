@@ -1,3 +1,7 @@
 with open("input.txt", "r") as f:
     text = f.read()
 print(text)
+
+for semn in ".,!?;:":
+    text = text.replace(semn, "")
+print(text)
