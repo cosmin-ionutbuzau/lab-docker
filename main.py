@@ -5,3 +5,6 @@ print(text)
 for semn in ".,!?;:":
     text = text.replace(semn, "")
 print(text)
+
+text = text.lower()
+print(text)
