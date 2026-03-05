@@ -8,3 +8,7 @@ print(text)
 
 text = text.lower()
 print(text)
+
+while "  " in text:
+    text = text.replace("  ", " ")
+print(text)
